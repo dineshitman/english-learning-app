@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Learning – Step by Step | ఇంగ్లీష్ నేర్చుకోండి</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">📚</span>
+        <div>
+          <h1>English Step by Step</h1>
+          <p class="subtitle">అడుగు అడుగుగా ఇంగ్లీష్ | CBSE Class 8</p>
+        </div>
+      </div>
+      <div class="progress-badge" id="progressBadge">0% complete</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="homeView" class="view active">
+      <div class="welcome-card">
+        <h2>Welcome! స్వాగతం!</h2>
+        <p><strong>CBSE Class 8 – Poorvi textbook</strong> | You can do this alone!</p>
+        <div class="school-sync">
+          <span class="school-badge">📖 Your school now</span>
+          <strong>Unit 1 · Chapter 1 — The Wit that Won Hearts</strong>
+          <p>Levels <strong>11–14</strong> match this chapter exactly. Open your Poorvi book beside the laptop when you reach Level 11.</p>
+          <p class="tel">School lo ippudu Chapter 1. Level 11 nunchi mee textbook tho paatu practice cheyandi.</p>
+        </div>
+        <div class="solo-guide">
+          <h3>📋 Your plan (మీ plan)</h3>
+          <ol>
+            <li><strong>Days 1–5:</strong> Levels 1–5 (words + simple sentences) — <em>do this first!</em></li>
+            <li><strong>Days 6–10:</strong> Levels 6–10 (reading + writing practice)</li>
+            <li><strong>Days 11–14:</strong> Levels 11–14 — <strong>same as school Chapter 1</strong></li>
+            <li>Click 🔊 → read aloud → read Telugu → write in the box</li>
+          </ol>
+          <p class="telugu-tip">తల్లిదండ్రులు: రోజుకు 5–10 నిమిషాలు మాత్రమే. Level 11 తర్వాత textbook open చేసి compare చేయమనండి.</p>
+        </div>
+      </div>
+      <div class="phase-label">Phase 1 — Foundation first (Levels 1–5) · 5 days</div>
+      <div class="levels-grid" id="levelsGrid1"></div>
+      <div class="phase-label">Phase 2 — Reading & Writing (Levels 6–10)</div>
+      <div class="levels-grid" id="levelsGrid2"></div>
+      <div class="phase-label">Phase 3 — ⭐ Poorvi Chapter 1 (your school lesson) · Levels 11–14</div>
+      <div class="levels-grid" id="levelsGrid3"></div>
+    </section>
+
+    <section id="lessonView" class="view">
+      <button class="back-btn" id="backBtn">← Back to Levels</button>
+      <div class="lesson-header">
+        <span class="level-tag" id="levelTag"></span>
+        <h2 id="lessonTitle"></h2>
+        <p id="lessonGoal" class="lesson-goal"></p>
+      </div>
+      <div id="lessonContent"></div>
+      <div class="lesson-nav">
+        <button class="btn btn-secondary" id="prevExercise" disabled>← Previous</button>
+        <span id="exerciseCounter"></span>
+        <button class="btn btn-primary" id="nextExercise">Next →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Open this page daily: <strong>http://localhost:8080</strong></p>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
